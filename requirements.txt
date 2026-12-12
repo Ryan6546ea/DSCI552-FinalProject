@@ -1,8 +1,5 @@
 # Python 3.12
-# Install: python -m pip install -r requirements.txt
-# Keras uses PyTorch as its backend; a GPU is optional.
-# For a CPU-only PyTorch build, use the official CPU package index:
-# https://download.pytorch.org/whl/cpu
+# Keras uses PyTorch as its backend.
 
 keras==3.15.1
 torch==2.14.1
